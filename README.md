@@ -41,7 +41,7 @@
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=yuexia-delisha&repo=AOD_ZZZ&theme=default&show_owner=true&hide_border=true" alt="AOD_ZZZ" />
   </a>
 
-**简介**：面向《绝区零》虚拟偶像团体「妄想天使」三小只定制的 Windows 音乐播放器
+**简介**：面向《绝区零》偶像团体「妄想天使」三小只定制的 Windows 音乐播放器
 **技术栈**：C++ · Qt6 · QMediaPlayer · VS2022
 
 🔗 [仓库地址 →](https://github.com/yuexia-delisha/AOD_ZZZ)
@@ -58,5 +58,4 @@
 <p align="center">
   🌙 <strong><em>终会相聚，与你同在</em></strong> ✨
 </p>
-
 

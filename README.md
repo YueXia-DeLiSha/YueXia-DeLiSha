@@ -10,11 +10,11 @@
 - 🧩 **角色**：C++ 学习兼开发者 / 独立创作者
 - 🎨 **兴趣**：桌面应用、游戏同人文化、优雅的代码设计
 - 📫 **联系我**：
-  <a href="mailto:mail@rinai.top"><img src="https://img.shields.io/badge/-mail@rinai.top-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a> 
+  <a href="mailto:mail@delishahk.com"><img src="https://img.shields.io/badge/-delishahk.com-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a> 
   <a href="mailto:l750243132@outlook.com"><img src="https://img.shields.io/badge/-l750243132@outlook.com-0078D4?style=flat-square&logo=MicrosoftOutlook&logoColor=white"/></a>
 - 🏠 **博客作品**：
   <a href="https://blog.rinai.top"><img src="https://img.shields.io/badge/技术博客-rinai.top-2ea44f?style=flat-square&logo=GitHubPages&logoColor=white"/></a> 
-  <a href="https://blog.delishahk.com"><img src="https://img.shields.io/badge/德丽莎主题小窝-delishahk.com-ff69b4?style=flat-square&logo=Blogger&logoColor=white"/></a>
+  <a href="https://blog.delishahk.com"><img src="https://img.shields.io/badge/圣芙蕾雅-delishahk.com-ff69b4?style=flat-square&logo=Blogger&logoColor=white"/></a>
 
 ---
 
